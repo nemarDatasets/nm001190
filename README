@@ -1,0 +1,42 @@
+# The causal role of the somatosensory cortex in prosocial behavior - EEG dataset
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: The causal role of the somatosensory cortex in prosocial behavior - EEG dataset. This deposit contains 32 participant(s); 64 EEG recording(s); task(s): moralface, moralface2ndpart, moralhand. Source record: https://zenodo.org/record/1213583.
+Participants performed a costly helping paradigm while their brain activity was recorded. For more information about the paradigm see the associate pubblication. For more infomation about the data see README.txt
+
+This BIDS dataset contains 64 recordings (64 BrainVision) from 32 subject labels, 26.9 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Gallo, Selene, Paracampo, Riccardo, Müller-Pinzler, Laura, Severo, Mario Carlo, Blömer, Laila, Fernandes-Henriques, Carolina, Henschel, Anna, Lammes, Balint Kallista, Maskaljunas, Tatjana, Suttrup, Judith, Avenanti, Alessio, Keysers, Christian, Gazzola, Valeria. "The causal role of the somatosensory cortex in prosocial behavior - EEG dataset". https://zenodo.org/record/1213583. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: The causal role of the somatosensory cortex in prosocial behavior - EEG dataset, https://doi.org/10.5281/zenodo.1213584 (CC-BY-4.0), retrieved 2026-12-05.
+Associated publication: https://doi.org/10.7554/elife.32740
+Participant count: the upstream record's description states no participant count (its other files or its paper may); the 32 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+
+## What was converted
+- Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+- BrainVision files (header, marker and data file) are copied apart from file renaming and the references between the three files (anonymisation edits, if any were made, are listed below); the markers are also listed in `events.tsv`.
+
+- Anonymisation edit in BrainVision marker files: the acquisition date/time field of the `New Segment` marker is set to `19000101000000000000` in 64 of the 64 .vmrk files (the NEMAR identifier sanitiser replaces the recording date); marker positions, types and descriptions are unchanged.
+
+- The free-text `[Comment]` block of the BrainVision headers (amplifier set-up and impedance table, which the NEMAR identifier screen flags as possible names) was emptied (the `[Comment]` section header is kept, its text is removed) in all 64 headers; channel table, markers and data are unchanged.
+
+## What was left out
+Files of the upstream record that are not recordings are not part of this deposit: 1 .txt file(s); everything in the 2 upstream archive(s) other than the recording files. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 500.0 Hz.
+
+## Licence and ethics status (2026-12-05)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: All studies have been approved by the Ethics Committee of the University of Amsterdam, The Netherlands (project identifiers: 2016-BC-7394, 2016-BC-7130, 2017-EXT-8467, 2016-PSY-6485, 2014-EXT-3476, and 2014-EXT-3432).
+
+## At a glance
+
+- 32 participant(s); 64 EEG recording(s); task(s): moralface, moralface2ndpart, moralhand; device (sidecar): Brain Products; sampling 500.0 Hz (conversion is signal-identical; details in Conversion above).
