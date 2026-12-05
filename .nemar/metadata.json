@@ -1,0 +1,165 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Gallo, Selene": {
+      "orcid": "0000-0003-4152-8808",
+      "affiliations": [
+        {
+          "name": "Netherlands Institute for Neuroscience, Royal Netherlands Academy of Art and Sciences (KNAW), Amsterdam, Netherlands"
+        }
+      ]
+    },
+    "Paracampo, Riccardo": {
+      "orcid": "0000-0001-9399-1306",
+      "affiliations": [
+        {
+          "name": "Netherlands Institute for Neuroscience, Royal Netherlands Academy of Art and Sciences (KNAW), Amsterdam, Netherlands"
+        },
+        {
+          "name": "Department of Psychology, Center for Studies and Research in Cognitive Neuroscience, University of Bologna, Cesena, Italy"
+        },
+        {
+          "name": "IRCCS Fondazione Santa Lucia, Rome, Italy"
+        }
+      ]
+    },
+    "Müller-Pinzler, Laura": {},
+    "Severo, Mario Carlo": {
+      "orcid": "0000-0001-7403-819X",
+      "affiliations": [
+        {
+          "name": "Netherlands Institute for Neuroscience, Royal Netherlands Academy of Art and Sciences (KNAW), Amsterdam, Netherlands"
+        }
+      ]
+    },
+    "Blömer, Laila": {},
+    "Fernandes-Henriques, Carolina": {
+      "orcid": "0000-0002-4019-2049",
+      "affiliations": [
+        {
+          "name": "Netherlands Institute for Neuroscience, Royal Netherlands Academy of Art and Sciences (KNAW), Amsterdam, Netherlands"
+        }
+      ]
+    },
+    "Henschel, Anna": {
+      "orcid": "0000-0003-1094-1587",
+      "affiliations": [
+        {
+          "name": "Netherlands Institute for Neuroscience, Royal Netherlands Academy of Art and Sciences (KNAW), Amsterdam, Netherlands"
+        }
+      ]
+    },
+    "Lammes, Balint Kallista": {},
+    "Maskaljunas, Tatjana": {},
+    "Suttrup, Judith": {
+      "orcid": "0000-0002-4034-1534",
+      "affiliations": [
+        {
+          "name": "Netherlands Institute for Neuroscience, Royal Netherlands Academy of Art and Sciences (KNAW), Amsterdam, Netherlands"
+        }
+      ]
+    },
+    "Avenanti, Alessio": {
+      "orcid": "0000-0003-1139-9996",
+      "affiliations": [
+        {
+          "name": "Department of Psychology, Center for Studies and Research in Cognitive Neuroscience, University of Bologna, Cesena, Italy"
+        },
+        {
+          "name": "IRCCS Fondazione Santa Lucia, Rome, Italy"
+        }
+      ]
+    },
+    "Keysers, Christian": {
+      "orcid": "0000-0002-2845-5467",
+      "affiliations": [
+        {
+          "name": "Netherlands Institute for Neuroscience, Royal Netherlands Academy of Art and Sciences (KNAW), Amsterdam, Netherlands"
+        },
+        {
+          "name": "Faculty of Social and Behavioural Sciences, University of Amsterdam, Amsterdam, Netherlands"
+        }
+      ]
+    },
+    "Gazzola, Valeria": {
+      "orcid": "0000-0003-0324-0619",
+      "affiliations": [
+        {
+          "name": "Netherlands Institute for Neuroscience, Royal Netherlands Academy of Art and Sciences (KNAW), Amsterdam, Netherlands"
+        },
+        {
+          "name": "Faculty of Social and Behavioural Sciences, University of Amsterdam, Amsterdam, Netherlands"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.1213584",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.7554/elife.32740",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5281/zenodo.1213583",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001190",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001190",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "The causal role of the somatosensory cortex in prosocial behavior - EEG dataset",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "14.74 GB (129 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "EEG recordings from 32 participants performing a costly helping paradigm, collected to investigate the causal role of the somatosensory cortex in prosocial behavior. The dataset comprises 64 BrainVision recordings (500 Hz) across the tasks moralface, moralface2ndpart and moralhand. It is a signal-identical BIDS conversion of the original Zenodo release.",
+  "methods_description": "Continuous EEG was recorded with a Brain Products system at 500 Hz while participants performed a costly helping paradigm. Recordings are provided in BrainVision format with event markers listed in events.tsv.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "prosocial behavior"
+    },
+    {
+      "term": "somatosensory cortex"
+    },
+    {
+      "term": "helping behavior"
+    },
+    {
+      "term": "Empathy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004645"
+    }
+  ],
+  "source_hash": "20a15274e1d6d83b46bd5a635ee8c9230af3df0ee80e8776fcf13acd6cff9b58"
+}
