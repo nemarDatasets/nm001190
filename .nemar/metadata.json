@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "The causal role of the somatosensory cortex in prosocial behavior - EEG dataset",
+  "description": "Raw, continuous EEG recordings from 32 participants performing a costly helping task in which they chose how much money to give up to reduce a confederate's pain. The confederate's pain was shown either through the hand's reaction (Hand condition) or through facial expression (Face condition). The dataset is Experiment 1 of a study on the causal role of the somatosensory cortex in prosocial behavior, and contains 64 BrainVision recordings in BIDS format.",
+  "methods_description": "EEG was recorded with a Brain Products actiCHamp amplifier at 500 Hz using 64 active channels in 10-20 positioning, with the ground on Fz. Face and Hand videos were presented in separate sessions about 20 minutes apart, in an order randomised across participants. Participants chose with a foot pedal how much of a 6 euro endowment per trial to give up to reduce the intensity of the confederate's next painful stimulation.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Gallo, Selene": {
       "orcid": "0000-0003-4152-8808",
@@ -94,6 +99,28 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "prosocial behavior"
+    },
+    {
+      "term": "somatosensory cortex"
+    },
+    {
+      "term": "empathy for pain"
+    },
+    {
+      "term": "costly helping"
+    },
+    {
+      "term": "Somatosensory Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013003"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.1213584",
@@ -116,16 +143,13 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "The causal role of the somatosensory cortex in prosocial behavior - EEG dataset",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
-    "14.74 GB (129 files)"
+    "14.74 GB (193 files)"
   ],
   "formats": [
     ".eeg",
@@ -135,26 +159,5 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "Raw continuous EEG of 32 participants performing the costly helping paradigm (Face and Hand conditions) of Gallo et al., eLife 2018;7:e32740, Experiment 1. 64 BrainVision recordings (actiCHamp, 500 Hz, 26.95 h) from the Raw_Data archive of Zenodo record 10.5281/zenodo.1213584; the Preprocessed archive was not converted.",
-  "methods_description": "Continuous EEG was recorded with a Brain Products actiCHamp amplifier at 500 Hz (64 channels, 160 in five participants of which 96 are unconnected) while participants watched videos of a confederate in pain and decided how much money to give up to reduce the next stimulation. Recordings are in BrainVision format with the markers listed in events.tsv.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "prosocial behavior"
-    },
-    {
-      "term": "somatosensory cortex"
-    },
-    {
-      "term": "helping behavior"
-    },
-    {
-      "term": "Empathy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004645"
-    }
-  ],
-  "source_hash": "20a15274e1d6d83b46bd5a635ee8c9230af3df0ee80e8776fcf13acd6cff9b58"
+  "source_hash": "c63bd5d4f8bea8bd567295449ba8a34d1fbc6aaa75a47b4be141114517395656"
 }
