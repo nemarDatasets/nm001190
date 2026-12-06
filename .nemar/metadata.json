@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The causal role of the somatosensory cortex in prosocial behavior - EEG dataset",
-  "description": "Raw, continuous EEG recordings from 32 participants performing a costly helping task, in which they decided how much money to give up to reduce a confederate's pain. The dataset is Experiment 1 of a study on the causal role of the somatosensory cortex in prosocial behavior. Face and Hand video conditions were recorded in separate sessions with a Brain Products actiCHamp amplifier at 500 Hz, and the data are provided in BIDS format.",
-  "methods_description": "EEG was recorded with a Brain Products actiCHamp amplifier at 500 Hz, with 64 active channels in 10-20 positioning and the ground on Fz. Participants performed a costly helping paradigm: they watched a video of a confederate receiving painful stimulation, chose with a foot pedal how much of 6 euro to give up to reduce the next stimulation's intensity, and then saw the confederate's response. The Face and Hand conditions were presented in separate sessions with a break of about 20 minutes between them.",
+  "description": "Raw, continuous EEG recordings from 32 participants performing a costly helping task in which they decided how much money to give up to reduce a confederate's pain. Experiment 1 of a study on the causal role of the somatosensory cortex in prosocial behavior. Face and Hand conditions were recorded in separate sessions with a Brain Products actiCHamp amplifier at 500 Hz. The data are provided in BIDS format as BrainVision recordings with event markers.",
+  "methods_description": "EEG was recorded with a Brain Products actiCHamp amplifier at 500 Hz (64 active channels, 10-20 positioning, ground on Fz). On each trial, participants watched a video of a confederate receiving a painful stimulation to the hand. They then chose with a foot pedal how much of 6 euro to give up to reduce the intensity of the next stimulation, and finally saw the confederate's response. Face and Hand video conditions were run in separate sessions about 20 minutes apart, in an order randomised across participants.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -110,10 +110,10 @@
       "term": "somatosensory cortex"
     },
     {
-      "term": "costly helping"
+      "term": "empathy for pain"
     },
     {
-      "term": "empathy for pain"
+      "term": "costly helping"
     },
     {
       "term": "Somatosensory Cortex",
@@ -159,5 +159,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "586a40e3e5dff79bcabbb6988d4f5e64b3139e942c420a6c77284b6f6ab7dd9d"
+  "source_hash": "3774848936f7fddf330259a6338219cb5ac3ff5860c7be7ed387e57b8c2fc49a"
 }
