@@ -21,17 +21,16 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.1213584",
-      "URL": "https://zenodo.org/record/1213583"
+      "URL": "https://zenodo.org/records/1213584"
     }
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.7554/elife.32740",
-    "https://zenodo.org/record/1213583",
-    "https://doi.org/10.5281/zenodo.1213583"
+    "https://doi.org/10.5281/zenodo.1213584"
   ],
   "EthicsApprovals": [
     "All studies have been approved by the Ethics Committee of the University of Amsterdam, The Netherlands (project identifiers: 2016-BC-7394, 2016-BC-7130, 2017-EXT-8467, 2016-PSY-6485, 2014-EXT-3476, and 2014-EXT-3432)."
   ],
-  "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.2",
+  "HowToAcknowledge": "Please cite the Zenodo record 10.5281/zenodo.1213584 (Gallo et al., 2018) and the associated publication, Gallo et al., eLife 2018;7:e32740, doi:10.7554/elife.32740."
 }

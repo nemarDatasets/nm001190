@@ -1,3 +1,12 @@
+1.0.2 2026-12-06
+  - Source citation made consistent: SourceDatasets, ReferencesAndLinks, README and CHANGES now cite only the Zenodo version record 10.5281/zenodo.1213584 (https://zenodo.org/records/1213584); the all-versions (concept) record identifier was removed from the SourceDatasets URL, ReferencesAndLinks, README and .nemar/metadata.json.
+  - Participant sub-part5: the Face session stored upstream as part5_moral_face and part5_moral_face_2ndpart is now task-moralface run-1 and run-2 (it was the separate task label moralface2ndpart); sub-part5 has no Hand recording upstream.
+  - events.tsv rewritten from the .vmrk markers: all 12,306 Stimulus markers and 174 New Segment markers are listed (the first New Segment marker of each recording was missing before), and value is now the trigger number written in the marker description (S 68 gives 68); before, value held converter running numbers that differed from the trigger codes in 6,130 of 12,306 Stimulus rows. events.json no longer claims trigger meanings that upstream does not document.
+  - Channels: in the 10 recordings of sub-part1 to sub-part5, channels 65 to 160 (listed as Disconnected in the original header impedance table; mean level about +/-0.41 V) are typed MISC and marked bad with a reason; low_cutoff and high_cutoff (software defaults of 0 and 250 Hz) are n/a; sidecars now give TaskDescription, ManufacturersModelName, SoftwareVersions, PowerLineFrequency 50, EEGGround Fz, EEGPlacementScheme 10-20 and RecordingDuration as samples divided by 500 Hz.
+  - BrainVision .vhdr and .vmrk files rebuilt from the upstream headers: only the file-name references, the emptied [Comment] text and the New Segment dates differ from upstream; the earlier version had also converted line endings (CR LF to LF, and CR CR LF to LF LF in sub-part1 to sub-part4), which is undone.
+  - README rewritten: upstream title, version and DOI, participant and recording counts against the paper (32 tested, 4 excluded from its analyses), task key, scope (Raw_Data.zip converted, Preprocessed.zip and README.txt not), header edits (comment text removed, New Segment dates rewritten), ethics sentence with its source, licence.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
 1.0.1 2026-12-05
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.

@@ -106,11 +106,6 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "10.5281/zenodo.1213583",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
       "identifier": "https://github.com/nemarDatasets/nm001190",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
@@ -140,8 +135,8 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "EEG recordings from 32 participants performing a costly helping paradigm, collected to investigate the causal role of the somatosensory cortex in prosocial behavior. The dataset comprises 64 BrainVision recordings (500 Hz) across the tasks moralface, moralface2ndpart and moralhand. It is a signal-identical BIDS conversion of the original Zenodo release.",
-  "methods_description": "Continuous EEG was recorded with a Brain Products system at 500 Hz while participants performed a costly helping paradigm. Recordings are provided in BrainVision format with event markers listed in events.tsv.",
+  "description": "Raw continuous EEG of 32 participants performing the costly helping paradigm (Face and Hand conditions) of Gallo et al., eLife 2018;7:e32740, Experiment 1. 64 BrainVision recordings (actiCHamp, 500 Hz, 26.95 h) from the Raw_Data archive of Zenodo record 10.5281/zenodo.1213584; the Preprocessed archive was not converted.",
+  "methods_description": "Continuous EEG was recorded with a Brain Products actiCHamp amplifier at 500 Hz (64 channels, 160 in five participants of which 96 are unconnected) while participants watched videos of a confederate in pain and decided how much money to give up to reduce the next stimulation. Recordings are in BrainVision format with the markers listed in events.tsv.",
   "keywords": [
     {
       "term": "EEG"

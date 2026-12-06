@@ -1,65 +1,65 @@
 name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
-Ch1	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch2	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch3	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch4	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch5	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch6	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch7	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch8	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch9	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch10	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch11	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch12	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch13	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch14	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch15	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch16	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch17	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch18	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch19	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch20	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch21	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch22	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch23	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch24	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch25	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch26	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch27	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch28	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch29	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch30	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch31	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch32	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch33	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch34	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch35	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch36	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch37	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch38	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch39	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch40	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch41	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch42	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch43	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch44	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch45	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch46	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch47	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch48	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch49	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch50	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch51	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch52	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch53	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch54	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch55	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch56	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch57	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch58	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch59	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch60	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch61	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch62	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch63	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-Ch64	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+Ch1	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch2	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch3	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch4	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch5	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch6	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch7	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch8	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch9	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch10	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch11	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch12	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch13	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch14	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch15	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch16	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch17	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch18	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch19	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch20	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch21	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch22	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch23	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch24	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch25	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch26	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch27	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch28	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch29	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch30	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch31	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch32	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch33	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch34	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch35	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch36	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch37	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch38	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch39	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch40	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch41	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch42	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch43	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch44	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch45	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch46	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch47	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch48	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch49	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch50	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch51	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch52	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch53	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch54	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch55	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch56	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch57	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch58	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch59	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch60	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch61	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch62	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch63	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a
+Ch64	EEG	uV	n/a	n/a	Scalp EEG electrode (label not given upstream)	500.0	good	n/a

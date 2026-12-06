@@ -1,19 +1,23 @@
 {
     "onset": {
-        "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
+        "Description": "Onset of the marker in seconds from the first data point of the recording: (marker position in data points - 1) divided by the sampling rate (500 Hz).",
         "Units": "s"
     },
     "duration": {
-        "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
+        "Description": "Marker length in seconds: the 'size in data points' field of the BrainVision marker (always 1 data point), divided by the sampling rate. Not an event duration.",
         "Units": "s"
     },
-    "sample": {
-        "Description": "The event onset time in number of sampling points.First sample is 0."
+    "trial_type": {
+        "Description": "BrainVision marker as written by the recorder: marker type and marker description joined by a slash. 'Stimulus/S<n>' marks a trigger with numeric code n (the recorder pads the description, e.g. 'S  1', 'S 51', 'S121'); 'New Segment/' is the BrainVision marker that starts a data segment. The meaning of the numeric trigger codes is not documented in the upstream record, its README.txt or the associated paper.",
+        "Levels": {
+            "New Segment/": "Start of a data segment in the BrainVision file (the first marker of every recording is at sample 0).",
+            "Stimulus/S<n>": "Trigger with numeric code n; meaning not documented upstream."
+        }
     },
     "value": {
-        "Description": "The event code (also known as trigger code or event ID) associated with the event."
+        "Description": "Numeric trigger code n taken from the marker description 'S n' of a Stimulus marker, as recorded (for example 'S 68' is 68). n/a for New Segment markers. The meaning of the codes is not documented upstream."
     },
-    "trial_type": {
-        "Description": "The type, category, or name of the event."
+    "sample": {
+        "Description": "Position of the marker in data points from the start of the recording, first data point = 0 (the BrainVision marker position minus 1)."
     }
 }

@@ -2,7 +2,7 @@ Brain Vision Data Exchange Marker File, Version 1.0
 
 [Common Infos]
 Codepage=UTF-8
-DataFile=sub-part5_task-moralface_eeg.eeg
+DataFile=sub-part5_task-moralface_run-1_eeg.eeg
 
 [Marker Infos]
 ; Each entry: Mk<Marker number>=<Type>,<Description>,<Position in data points>,
