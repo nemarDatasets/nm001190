@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The causal role of the somatosensory cortex in prosocial behavior - EEG dataset",
-  "description": "Raw, continuous EEG recordings from 32 participants performing a costly helping task in which they chose how much money to give up to reduce a confederate's pain. The confederate's pain was shown either through the hand's reaction (Hand condition) or through facial expression (Face condition). The dataset is Experiment 1 of a study on the causal role of the somatosensory cortex in prosocial behavior, and contains 64 BrainVision recordings in BIDS format.",
-  "methods_description": "EEG was recorded with a Brain Products actiCHamp amplifier at 500 Hz using 64 active channels in 10-20 positioning, with the ground on Fz. Face and Hand videos were presented in separate sessions about 20 minutes apart, in an order randomised across participants. Participants chose with a foot pedal how much of a 6 euro endowment per trial to give up to reduce the intensity of the confederate's next painful stimulation.",
+  "description": "Raw, continuous EEG recordings from 32 participants performing a costly helping task in which they chose how much money to give up to reduce a confederate's pain. The Face and Hand conditions differ in whether the confederate's pain is conveyed by facial expression or by hand reaction. The data come from Experiment 1 of Gallo et al. (eLife 2018), which investigated the causal role of the somatosensory cortex in prosocial behavior.",
+  "methods_description": "EEG was recorded with a Brain Products actiCHamp amplifier at 500 Hz (64 active channels, 10-20 positioning, ground on Fz). Participants watched videos of a confederate receiving painful stimulation and used a foot pedal to decide how much of a 6 euro endowment to give up per trial. Face and Hand videos were shown in separate sessions, with a break of about 20 minutes between them, in an order randomised across participants.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -159,5 +159,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "c63bd5d4f8bea8bd567295449ba8a34d1fbc6aaa75a47b4be141114517395656"
+  "source_hash": "36bfc18583927582cf347d2200d5f74c6327ed724e844129a600f2026b10f372"
 }
