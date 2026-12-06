@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The causal role of the somatosensory cortex in prosocial behavior - EEG dataset",
-  "description": "Raw, continuous EEG recordings from 32 participants performing a costly helping task in which they decided how much money to give up to reduce a confederate's pain. Face and Hand conditions differed in whether the confederate's pain was shown through facial expression or hand reaction. The data accompany a study of the causal role of the somatosensory cortex in prosocial behavior, and were recorded with a 64-channel Brain Products actiCHamp system at 500 Hz.",
-  "methods_description": "EEG was recorded with a Brain Products actiCHamp amplifier at 500 Hz using 64 active channels in 10-20 positioning, with the ground on Fz. Each trial included a fixation cross and a video of a confederate receiving painful stimulation. The participant then chose with a foot pedal how much of 6 euro to give up to reduce the next stimulation, and finally saw a video of the confederate's response. Face and Hand videos were presented in separate sessions about 20 minutes apart, in an order randomised across participants.",
+  "description": "Raw, continuous EEG recordings from 32 participants performing a costly helping task, in which they decided how much money to give up to reduce a confederate's pain. The dataset is Experiment 1 of a study on the causal role of the somatosensory cortex in prosocial behavior. Face and Hand video conditions were recorded in separate sessions with a Brain Products actiCHamp amplifier at 500 Hz, and the data are provided in BIDS format.",
+  "methods_description": "EEG was recorded with a Brain Products actiCHamp amplifier at 500 Hz, with 64 active channels in 10-20 positioning and the ground on Fz. Participants performed a costly helping paradigm: they watched a video of a confederate receiving painful stimulation, chose with a foot pedal how much of 6 euro to give up to reduce the next stimulation's intensity, and then saw the confederate's response. The Face and Hand conditions were presented in separate sessions with a break of about 20 minutes between them.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -149,7 +149,7 @@
     "eeg"
   ],
   "sizes": [
-    "14.74 GB (193 files)"
+    "14.74 GB (195 files)"
   ],
   "formats": [
     ".eeg",
@@ -159,5 +159,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "fbc746057a841c6967416617dcafb3b2ebb06dc6a5450db4567319638361e95a"
+  "source_hash": "586a40e3e5dff79bcabbb6988d4f5e64b3139e942c420a6c77284b6f6ab7dd9d"
 }
