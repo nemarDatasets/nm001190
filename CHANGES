@@ -1,3 +1,6 @@
+1.0.3 2026-12-13
+  - Update metadata date.
+
 1.0.2 2026-12-06
   - Source citation made consistent: SourceDatasets, ReferencesAndLinks, README and CHANGES now cite only the Zenodo version record 10.5281/zenodo.1213584 (https://zenodo.org/records/1213584); the all-versions (concept) record identifier was removed from the SourceDatasets URL, ReferencesAndLinks, README and .nemar/metadata.json.
   - Participant sub-part5: the Face session stored upstream as part5_moral_face and part5_moral_face_2ndpart is now task-moralface run-1 and run-2 (it was the separate task label moralface2ndpart); sub-part5 has no Hand recording upstream.
