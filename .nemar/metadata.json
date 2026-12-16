@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The causal role of the somatosensory cortex in prosocial behavior - EEG dataset",
-  "description": "Raw, continuous EEG recordings from 32 participants performing a costly helping task in which they decided how much money to give up to reduce a confederate's pain. The experiment (Experiment 1 of Gallo et al., 2018) presented the confederate's pain either through the hand's reaction or through facial expression, in separate sessions. The data are BIDS-formatted BrainVision recordings with event markers, and accompany a study on the causal role of the somatosensory cortex in prosocial behavior.",
-  "methods_description": "EEG was recorded with a Brain Products actiCHamp amplifier at 500 Hz (64 active channels, 10-20 positioning, ground on Fz). Each trial comprised a fixation cross, a video of a confederate receiving painful stimulation, a foot-pedal choice of how much of a 6 euro endowment to give up to reduce the next stimulation intensity, and a 2 s video of the confederate's response. Face and Hand video conditions were shown in separate sessions about 20 minutes apart, in an order randomised across participants.",
+  "description": "Raw, continuous EEG recordings from 32 participants performing a costly helping paradigm, in which they chose how much money to give up to reduce a confederate's pain. Experiment 1 of a study on the causal role of the somatosensory cortex in prosocial behavior. Face and Hand conditions were recorded in separate sessions, 64 BrainVision recordings in total, organized in BIDS.",
+  "methods_description": "EEG was recorded with a Brain Products actiCHamp amplifier at 500 Hz, with 64 active channels in 10-20 positioning and the ground on Fz. In each trial, participants watched a video of a confederate receiving painful stimulation, chose with a foot pedal how much of 6 euro to give up to reduce the next stimulation, and then watched the confederate's response. The Face and Hand video conditions were shown in separate sessions in an order randomised across participants.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -113,14 +113,12 @@
       "term": "helping behavior"
     },
     {
-      "term": "Empathy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004645"
+      "term": "pain empathy"
     },
     {
-      "term": "Pain",
+      "term": "Electroencephalography",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D010146"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -161,5 +159,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "3b84f9c830634264c117f087074a58b2076f542318b36194e9f20fc9927e96d3"
+  "source_hash": "3bde8f56e47131cf5fa3f84d0c1560518eeddb50f82f6bddb64ef9051e66c811"
 }
