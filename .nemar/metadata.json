@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The causal role of the somatosensory cortex in prosocial behavior - EEG dataset",
-  "description": "Raw, continuous EEG recordings from 32 participants performing a costly helping task in which they decided how much money to give up to reduce a confederate's pain. Pain was conveyed either through the confederate's facial expression (Face condition) or through the hand's reaction (Hand condition). The data are Experiment 1 of a study on the causal role of the somatosensory cortex in prosocial behavior, recorded with a 64-channel actiCHamp system at 500 Hz and stored in BrainVision format.",
-  "methods_description": "EEG was recorded with a Brain Products actiCHamp amplifier (64 active channels, 10-20 positioning, ground on Fz) at 500 Hz using PyCorder. Participants performed a costly helping paradigm in which they used a foot pedal to give up part of a 6 euro endowment per trial to reduce the intensity of a confederate's next painful stimulation. Face and Hand videos were presented in separate sessions about 20 minutes apart, in an order randomised across participants.",
+  "description": "Raw, continuous EEG recordings from 32 participants performing a costly helping task in which they chose how much money to give up to reduce a confederate's pain. Face and Hand conditions differed in how the confederate's pain was shown (facial expression versus hand reaction). The dataset is Experiment 1 of a study on the causal role of the somatosensory cortex in prosocial behaviour, and it includes 64 BrainVision recordings with event markers.",
+  "methods_description": "EEG was recorded with a Brain Products actiCHamp amplifier at 500 Hz, with 64 active channels in 10-20 positioning and the ground on Fz. Each trial presented a video of a confederate receiving a painful stimulation. The participant then chose with a foot pedal how much of 6 euro to give up to reduce the next stimulation, and finally saw a video of the confederate's response. Face and Hand videos were shown in separate sessions in an order randomised across participants.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -110,20 +110,15 @@
       "term": "somatosensory cortex"
     },
     {
-      "term": "helping behavior"
+      "term": "empathy for pain"
     },
     {
-      "term": "pain empathy"
+      "term": "costly helping"
     },
     {
       "term": "Somatosensory Cortex",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D013003"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -154,15 +149,16 @@
     "eeg"
   ],
   "sizes": [
-    "14.74 GB (195 files)"
+    "14.74 GB (129 files)"
   ],
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "d98a9a367cbb72d5b475776716a442672249ce6eca020184c087365f7ac0b01d"
+  "source_hash": "dcda26126733efa697a75f956250685e18f3107a98293025cb6d0c52dd58e797"
 }
