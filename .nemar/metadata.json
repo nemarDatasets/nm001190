@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The causal role of the somatosensory cortex in prosocial behavior - EEG dataset",
-  "description": "Raw, continuous EEG recordings from 32 participants performing a costly helping paradigm, in which they chose how much money to give up to reduce a confederate's pain. Experiment 1 of a study on the causal role of the somatosensory cortex in prosocial behavior. Face and Hand conditions were recorded in separate sessions, 64 BrainVision recordings in total, organized in BIDS.",
-  "methods_description": "EEG was recorded with a Brain Products actiCHamp amplifier at 500 Hz, with 64 active channels in 10-20 positioning and the ground on Fz. In each trial, participants watched a video of a confederate receiving painful stimulation, chose with a foot pedal how much of 6 euro to give up to reduce the next stimulation, and then watched the confederate's response. The Face and Hand video conditions were shown in separate sessions in an order randomised across participants.",
+  "description": "Raw, continuous EEG recordings from 32 participants performing a costly helping task in which they decided how much money to give up to reduce a confederate's pain. Pain was conveyed either through the confederate's facial expression (Face condition) or through the hand's reaction (Hand condition). The data are Experiment 1 of a study on the causal role of the somatosensory cortex in prosocial behavior, recorded with a 64-channel actiCHamp system at 500 Hz and stored in BrainVision format.",
+  "methods_description": "EEG was recorded with a Brain Products actiCHamp amplifier (64 active channels, 10-20 positioning, ground on Fz) at 500 Hz using PyCorder. Participants performed a costly helping paradigm in which they used a foot pedal to give up part of a 6 euro endowment per trial to reduce the intensity of a confederate's next painful stimulation. Face and Hand videos were presented in separate sessions about 20 minutes apart, in an order randomised across participants.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -116,6 +116,11 @@
       "term": "pain empathy"
     },
     {
+      "term": "Somatosensory Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013003"
+    },
+    {
       "term": "Electroencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
@@ -159,5 +164,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "3bde8f56e47131cf5fa3f84d0c1560518eeddb50f82f6bddb64ef9051e66c811"
+  "source_hash": "d98a9a367cbb72d5b475776716a442672249ce6eca020184c087365f7ac0b01d"
 }
