@@ -21,7 +21,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.1213584",
-      "URL": "https://zenodo.org/records/1213584"
+      "URL": "https://zenodo.org/records/1213584",
+      "Version": "Toolbox Fieldtrip 20160401 on Matlab R2014a"
     }
   ],
   "ReferencesAndLinks": [
