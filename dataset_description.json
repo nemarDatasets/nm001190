@@ -6,9 +6,9 @@
   "Authors": [
     "Gallo, Selene",
     "Paracampo, Riccardo",
-    "M\u00fcller-Pinzler, Laura",
+    "Müller-Pinzler, Laura",
     "Severo, Mario Carlo",
-    "Bl\u00f6mer, Laila",
+    "Blömer, Laila",
     "Fernandes-Henriques, Carolina",
     "Henschel, Anna",
     "Lammes, Balint Kallista",
@@ -33,5 +33,6 @@
     "All studies have been approved by the Ethics Committee of the University of Amsterdam, The Netherlands (project identifiers: 2016-BC-7394, 2016-BC-7130, 2017-EXT-8467, 2016-PSY-6485, 2014-EXT-3476, and 2014-EXT-3432)."
   ],
   "Version": "1.0.4",
-  "HowToAcknowledge": "Please cite the Zenodo record 10.5281/zenodo.1213584 (Gallo et al., 2018) and the associated publication, Gallo et al., eLife 2018;7:e32740, doi:10.7554/elife.32740."
+  "HowToAcknowledge": "Please cite the Zenodo record 10.5281/zenodo.1213584 (Gallo et al., 2018) and the associated publication, Gallo et al., eLife 2018;7:e32740, doi:10.7554/elife.32740.",
+  "DatasetDOI": "10.82901/nemar.nm001190"
 }
